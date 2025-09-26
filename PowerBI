@@ -1,0 +1,49 @@
+Oracle sql plus: database file
+https://drive.google.com/file/d/1_LGZZOL9x2HUSArVoy2M4Sl6eCJ1JZqw/view?pli=1
+
+
+* tiger is password for database
+
+
+report link check:
+https://app.powerbi.com/links/GTIa_V3rbz?ctid=9e47cb0b-e0f5-4a19-b785-ba4321a63cdc&pbi_source=linkShare
+
+
+
+car sales dashboard
+
+1.	Overall Sales Trend
+	•	Show total Cars Sold over the last 3 years.
+	•	Display monthly trends with line charts.
+2.	Dealer-wise Performance
+	•	Compare sales performance across all dealers.
+	•	Find the best-performing dealer and the lowest-performing dealer.
+
+
+3.	Car Model Analysis
+	•	Which car model sells the most?
+	•	Which model has the highest unsold stock?
+
+	
+4.	Revenue Insights
+	•	Total revenue by year, month, dealer, and car model.
+	•	Which car model contributes the highest revenue?
+5.	Inventory Analysis
+	•	Calculate the ratio of Sold vs Unsold cars.
+	•	Identify months where unsold cars were unusually high.
+
+
+6.	KPIs (Key Performance Indicators)
+	•	Total Cars Produced
+	•	Total Cars Sold
+	•	Unsold Inventory %
+	•	Total Revenue
+	•	Average Revenue per Car Sold
+
+
+
+7.	Year-over-Year Growth
+	•	Compare 2023 vs 2024 vs 2025 in terms of sales and revenue.
+8.	Optional (Advanced DAX)
+	•	Create a cumulative sales measure to show running totals.
+	•	Build a profitability measure assuming a fixed margin % on revenue.
